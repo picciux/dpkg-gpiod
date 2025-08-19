@@ -1,0 +1,5 @@
+libgpiod (2.2.2-1) bookworm; urgency=low
+
+  * Package libgpiod version 2.2.2.
+
+ -- Matteo Piscitelli <matteo@matteopiscitelli.it>  Tue, 19 Aug 2025 02:34:39 +0000

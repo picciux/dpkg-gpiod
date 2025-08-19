@@ -1,0 +1,2 @@
+/usr/lib/*/libgpiod.so.*
+/usr/lib/*/pkgconfig
