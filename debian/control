@@ -1,5 +1,5 @@
 Source: libgpiod
-Section: unknown
+Section: libs
 Priority: optional
 Maintainer: Matteo Piscitelli <matteo@matteopiscitelli.it>
 Build-Depends: debhelper-compat (= 13), autoconf-archive, libtool, pkg-config, libedit-dev, help2man
@@ -44,6 +44,7 @@ Description: C library for interacting with Linux GPIO device - static libraries
 Package: gpiod
 Architecture: any
 Multi-Arch: foreign
+Section: misc
 Depends: libgpiod3 (= ${binary:Version}), ${misc:Depends}, ${shlibs:Depends}
 Description: Tools for interacting with Linux GPIO character device - binary
  libgpiod encapsulates the ioctl calls and data structures
