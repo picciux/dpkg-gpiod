@@ -2,3 +2,4 @@
 /usr/lib/*/libgpiod.so
 /usr/lib/*/libgpiod.a
 /usr/lib/*/libgpiod.la
+/usr/lib/*/pkgconfig
